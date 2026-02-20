@@ -1,6 +1,6 @@
 # BEARR - Better Efficient Alternative to RocksDB in Rust
 <p align="center">
-  <img src="img/bearr.png" width="500" />
+  <img src="https://github.com/aricasas/BEARR/blob/main/img/bearr.png" width="500" />
 </p>
 
 BEARR is a high-performance, multithread key-value engine written in Rust.
