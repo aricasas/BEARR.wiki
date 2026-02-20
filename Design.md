@@ -1,6 +1,9 @@
 
 ## Design
 
+```mermaid
+```
+
 ### Public interface
 
 The KV-store APIs are implemented on the `Database` struct in `database.rs`.
